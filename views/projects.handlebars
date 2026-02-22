@@ -1,0 +1,30 @@
+{{#section 'styles'}}
+<style>
+    .project-card {
+        border: 1px solid #d4cec4;
+        border-radius: 8px;
+        padding: 20px;
+        margin-bottom: 16px;
+    }
+</style>
+{{/section}}
+
+<h2>Projects</h2>
+<p>Projects that I've built.</p>
+
+{{#each projects}}
+<div class="project-card">
+    <h3>{{this.title}}</h3>
+    <p>{{this.description}}</p>
+
+    {{#if this.course}}
+    <p><strong>Course:</strong> {{this.course}}</p>
+    {{else}}
+    <p>Pet Project</p>
+    {{/if}}
+</div>
+{{/each}}
+
+{{#unless projects}}
+<p>No projects available yet.</p>
+{{/unless}}
