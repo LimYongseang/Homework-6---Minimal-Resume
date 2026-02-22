@@ -25,7 +25,8 @@ app.get('/', (req, res) => {
     try {
 
         const context = {
-            PageTitle: 'Resume',
+            pageTitle: 'Resume',
+            isHome: true,
             Name: 'Yongseang Lim',
             Phone: '0123 365 556',
             Email: 'yongseanglim@gmail.com',
